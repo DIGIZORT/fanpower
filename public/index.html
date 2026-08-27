@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>DTS FanPower</title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <main id="app">
+      <section class="hero">
+        <p class="eyebrow">ENTER DTS</p>
+        <h1>Futuristic Multiplayer Superhero Technology System</h1>
+        <p>Login, claim a character, activate a suit, join live missions, fire powers, and watch realtime operational events.</p>
+      </section>
+      <section class="grid">
+        <div class="panel">
+          <h2>Secure Login</h2>
+          <input id="callsign" placeholder="Callsign">
+          <input id="password" placeholder="Password" type="password">
+          <input id="invite" placeholder="DZJ invite code (optional)">
+          <button onclick="register()">Create Access</button>
+          <button onclick="login()">Login</button>
+          <pre id="me"></pre>
+        </div>
+        <div class="panel">
+          <h2>Character Select / Claim</h2>
+          <div id="characters"></div>
+        </div>
+        <div class="panel">
+          <h2>Mission Lobby / Powers</h2>
+          <div id="missions"></div>
+          <button onclick="suitUp()">Suit Up</button>
+          <button onclick="power('pulse')">Pulse Strike</button>
+          <button onclick="power('ultimate')">Ultimate Takeover</button>
+        </div>
+        <div class="panel">
+          <h2>DZJ Master Control</h2>
+          <button onclick="dzj()">Open Control</button>
+          <pre id="dzj"></pre>
+        </div>
+        <div class="panel wide">
+          <h2>Realtime Events</h2>
+          <pre id="events"></pre>
+        </div>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
